@@ -1,4 +1,4 @@
-# Project: AI Powered Chatbot
+#### Project: AI Powered Chatbot
 
 An AI chatbot built with a Laravel backend and a React frontend.
 The user sends a message, the backend forwards it to the Gemini API,
