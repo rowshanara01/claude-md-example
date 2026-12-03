@@ -21,7 +21,7 @@ Frontend (inside the React folder):
 - `npm run dev`: start the dev server (use `npm start` if Create React App)
 - `npm run build`: create a production build
 
-## How Chat Works
+#### How Chat Works
 1. The user types a message in the React chat component.
 2. React sends the message to the chat route in Laravel (see `routes/api.php`).
 3. The Laravel controller calls the Gemini API with the message.
