@@ -4,13 +4,13 @@ An AI chatbot built with a Laravel backend and a React frontend.
 The user sends a message, the backend forwards it to the Gemini API,
 and the reply is returned to the frontend.
 
-## Tech Stack
+#### Tech Stack
 - Backend: Laravel (see `composer.json` for the version)
 - Frontend: React (see `package.json` for the version)
 - Database: MySQL
 - AI: Google Gemini API (key stored as `GEMINI_API_KEY` in `.env`)
 
-## Commands
+#### Commands
 Backend (project root):
 - `php artisan serve`: start the Laravel server
 - `php artisan migrate`: run database migrations
