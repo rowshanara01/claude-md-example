@@ -27,7 +27,7 @@ Frontend (inside the React folder):
 3. The Laravel controller calls the Gemini API with the message.
 4. The reply is returned as JSON and displayed in the React UI.
 
-## Rules
+#### Rules
 - Never edit or commit the `.env` file.
 - Never hardcode the Gemini API key; read it from `GEMINI_API_KEY` in `.env`.
 - Ask before installing any new package.
